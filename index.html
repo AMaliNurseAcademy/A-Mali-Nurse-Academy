@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123c45">
+<title>A.Mali Nurse Academy | Learn. Understand. Prepare.</title>
+<meta name="description" content="A.Mali Nurse Academy — accessible nursing theory learning, revision and preparation.">
+<style>
+:root{--navy:#123c45;--teal:#1b7c78;--mint:#e8f5f1;--gold:#e9b85b;--ink:#19343a;--muted:#61777b;--paper:#fbfdfc;--white:#fff;--line:#dce9e5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+a{color:inherit}.wrap{width:min(1100px,92%);margin:auto}.top{background:var(--navy);color:#fff;padding:10px 0;font-size:.9rem}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;color:var(--navy)}.logo{width:44px;height:44px;border-radius:14px;background:var(--mint);display:grid;place-items:center;font-size:1.5rem}.brand small{display:block;font-size:.72rem;font-weight:600;color:var(--muted);letter-spacing:.04em}.links{display:flex;gap:18px;align-items:center}.links a{text-decoration:none;font-weight:650;font-size:.94rem}.links a:hover{color:var(--teal)}.menu{display:none;background:var(--mint);border:0;border-radius:10px;padding:9px 12px;font-size:1.1rem}
+.hero{background:linear-gradient(120deg,#eaf6f2 0%,#f8fbf8 58%,#fff4dc 100%);padding:68px 0 58px}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:40px}.eyebrow{color:var(--teal);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.3rem,5vw,4.1rem);line-height:1.08;color:var(--navy);margin:14px 0}.hero p{font-size:1.12rem;color:#496267;max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;border:0;border-radius:12px;padding:13px 19px;font-weight:800;text-decoration:none;cursor:pointer}.primary{background:var(--teal);color:#fff}.secondary{background:#fff;color:var(--navy);border:1px solid var(--line)}.nurse-card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:26px;box-shadow:0 18px 45px #123c4512;text-align:center}.bot{width:150px;height:150px;border-radius:42px;background:var(--mint);margin:0 auto 14px;display:grid;place-items:center;font-size:5.2rem}.nurse-card h2{margin:5px 0;color:var(--navy)}.nurse-card p{font-size:.95rem;margin:0 auto;color:var(--muted)}
+section{padding:58px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 30px}.section-head h2{color:var(--navy);font-size:clamp(1.8rem,3vw,2.5rem);margin:7px 0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}.card .emoji{font-size:1.9rem}.card h3{color:var(--navy);margin:9px 0 6px}.card p{color:var(--muted);margin:0}.soft{background:var(--mint)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{background:#fff;border-radius:16px;padding:20px;border:1px solid #d4e8e1}.num{width:34px;height:34px;background:var(--gold);border-radius:50%;display:grid;place-items:center;font-weight:900;color:#3d321c}
+.tutor{background:var(--navy);color:#fff}.tutor .section-head h2,.tutor .section-head p{color:#fff}.chat{max-width:760px;margin:auto;background:#fff;color:var(--ink);border-radius:20px;overflow:hidden}.chat-head{background:#eaf6f2;padding:16px 20px;display:flex;align-items:center;gap:12px}.chat-head .mini{font-size:2rem}.chat-body{padding:18px;min-height:210px;max-height:340px;overflow:auto}.bubble{padding:12px 15px;border-radius:15px;margin:8px 0;max-width:88%;white-space:pre-wrap}.botmsg{background:#eef6f3;border-top-left-radius:4px}.usermsg{background:#dcefed;margin-left:auto;border-top-right-radius:4px}.chat-controls{border-top:1px solid var(--line);padding:14px;display:flex;gap:8px;flex-wrap:wrap}.chat-controls input{flex:1;min-width:150px;padding:12px;border:1px solid #cbdcd7;border-radius:10px;font:inherit}.smallbtn{padding:11px 13px;border-radius:10px;border:0;background:var(--teal);color:#fff;font-weight:750;cursor:pointer}.smallbtn.alt{background:#e8f5f1;color:var(--navy)}.notice{font-size:.85rem;color:#63777a;padding:0 18px 16px}.lang{padding:9px;border:1px solid var(--line);border-radius:9px;background:#fff}
+footer{background:#0c2d34;color:#e8f4f1;padding:30px 0}footer p{margin:5px 0;color:#c4d8d5;font-size:.9rem}.footerrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr}.links{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.hero{padding:45px 0}.nurse-card{max-width:360px;margin:auto}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Accessible nursing theory learning</span><span>South Africa • Online learning</span></div></div>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="logo">🩺</span><span>A.Mali Nurse Academy<small>LEARN • UNDERSTAND • PREPARE</small></span></a>
+<button class="menu" id="menu" aria-label="Open menu">☰</button>
+<nav class="links" id="links"><a href="#courses">Courses</a><a href="#about">About</a><a href="#nurse-mali">Nurse Mali</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Your learning journey starts here</div><h1>Build your nursing knowledge with confidence.</h1>
+<p>Friendly, accessible nursing theory support for learners, aspiring nurses and people working in healthcare.</p>
+<div class="actions"><a class="btn primary" href="#courses">Explore learning</a><a class="btn secondary" href="#nurse-mali">Meet Nurse Mali</a></div></div>
+<div class="nurse-card"><div class="bot">👩🏽‍⚕️</div><h2>Meet Nurse Mali</h2><p>Your friendly study companion for nursing theory, revision and learning support.</p></div>
+</div></section>
+<section id="courses"><div class="wrap"><div class="section-head"><div class="eyebrow">Learning areas</div><h2>Start with the foundations</h2><p>Introductory study topics to help you understand important nursing concepts.</p></div>
+<div class="grid">
+<article class="card"><div class="emoji">🫀</div><h3>Anatomy & Physiology</h3><p>Explore body systems, their structures and how they work together.</p></article>
+<article class="card"><div class="emoji">🧼</div><h3>Infection Prevention</h3><p>Learn about hand hygiene, standard precautions and safe environments.</p></article>
+<article class="card"><div class="emoji">💬</div><h3>Communication</h3><p>Practise respectful communication, listening and professional conduct.</p></article>
+<article class="card"><div class="emoji">🩹</div><h3>Basic Nursing Concepts</h3><p>Build introductory knowledge of comfort, observation and patient dignity.</p></article>
+<article class="card"><div class="emoji">📚</div><h3>Study & Exam Preparation</h3><p>Use revision prompts and practice questions to strengthen understanding.</p></article>
+<article class="card"><div class="emoji">🌍</div><h3>Multilingual Learning</h3><p>Our learning vision includes English, isiXhosa and Afrikaans support.</p></article>
+</div></div></section>
+<section class="soft" id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">About the academy</div><h2>Learn. Understand. Prepare. Make a difference.</h2><p>A.Mali Nurse Academy aims to make nursing theory easier to access and understand, with clear explanations and supportive practice.</p></div>
+<div class="steps"><div class="step"><div class="num">1</div><h3>Learn</h3><p>Explore key concepts in simple, structured lessons.</p></div><div class="step"><div class="num">2</div><h3>Understand</h3><p>Ask questions, review examples and build confidence.</p></div><div class="step"><div class="num">3</div><h3>Prepare</h3><p>Practise with quizzes and prepare for further learning.</p></div></div></div></section>
+<section class="tutor" id="nurse-mali"><div class="wrap"><div class="section-head"><div class="eyebrow" style="color:#b9e7d9">Your study companion</div><h2>Ask Nurse Mali</h2><p>Try this starter demonstration. The live AI connection is not yet enabled.</p></div>
+<div class="chat"><div class="chat-head"><span class="mini">👩🏽‍⚕️</span><div><strong>Nurse Mali</strong><br><small>Study assistant demonstration</small></div><select class="lang" id="lang" aria-label="Language"><option value="en-ZA">English</option><option value="xh-ZA">isiXhosa</option><option value="af-ZA">Afrikaans</option></select></div>
+<div class="chat-body" id="chat"><div class="bubble botmsg">Hello! I'm Nurse Mali. Ask me about anatomy, infection prevention or communication. This is a basic demonstration, not yet a live AI tutor.</div></div>
+<div class="chat-controls"><input id="question" placeholder="Type a nursing theory question…" aria-label="Your question"><button class="smallbtn" id="send">Send</button><button class="smallbtn alt" id="speak">🔊 Speak</button><button class="smallbtn alt" id="mic">🎙️</button></div>
+<div class="notice">Voice features depend on your browser and device. This demo does not provide diagnosis, treatment or emergency advice.</div></div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Stay connected</div><h2>Welcome to A.Mali Nurse Academy</h2><p>Website launch version. Add your official email address and social links here when ready.</p></div><div class="card" style="max-width:700px;margin:auto;text-align:center"><h3>Our promise</h3><p>We support learning and revision. This academy is not a substitute for accredited nursing education, supervised clinical training, professional registration or advice from a qualified healthcare professional.</p></div></div></section>
+</main>
+<footer><div class="wrap footerrow"><div><strong>A.Mali Nurse Academy</strong><p>Learn. Understand. Prepare. Make a difference.</p></div><p>© <span id="year"></span> A.Mali Nurse Academy<br>Educational information only.</p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+$('year').textContent=new Date().getFullYear();
+$('menu').onclick=()=>$('links').classList.toggle('open');
+document.querySelectorAll('#links a').forEach(a=>a.onclick=()=>$('links').classList.remove('open'));
+let lastAnswer="Hello! I'm Nurse Mali. Ask me about anatomy, infection prevention or communication.";
+function answer(q,lang){
+ const s=q.toLowerCase();
+ if(lang==='xh-ZA') return 'Enkosi ngombuzo wakho. Okwangoku le yidemo elula. Nceda ufunde imigaqo yokhuseleko noncedo kwingcali yezempilo xa kuyimfuneko.';
+ if(lang==='af-ZA') return 'Dankie vir jou vraag. Dit is tans ’n eenvoudige demonstrasie. Raadpleeg betroubare studiemateriaal en ’n gekwalifiseerde gesondheidswerker waar nodig.';
+ if(/infection|hand wash|hygiene|germ/.test(s)) return 'Infection prevention helps reduce the spread of microorganisms. Important measures include hand hygiene, appropriate personal protective equipment, cleaning, safe waste handling and following standard precautions.';
+ if(/anatomy|heart|lung|body|physiology/.test(s)) return 'Anatomy is the study of body structures. Physiology is the study of how those structures function. For example, the heart is an organ that pumps blood around the body.';
+ if(/communication|patient|listen/.test(s)) return 'Good healthcare communication is clear, respectful and compassionate. Listen carefully, protect privacy, use language the person understands and check that important information has been understood.';
+ if(/nurse|nursing/.test(s)) return 'Nursing involves supporting health, preventing illness and providing care within a professional scope of practice. Study with approved materials and learn under qualified educators.';
+ return 'That is a good study question. This starter demo has a limited set of prepared explanations. A secure AI connection still needs to be added before I can answer a wide range of questions.';
+}
+function add(text,cls){const d=document.createElement('div');d.className='bubble '+cls;d.textContent=text;$('chat').appendChild(d);$('chat').scrollTop=$('chat').scrollHeight;}
+function send(){const q=$('question').value.trim();if(!q)return;add(q,'usermsg');$('question').value='';lastAnswer=answer(q,$('lang').value);add(lastAnswer,'botmsg');}
+$('send').onclick=send;$('question').addEventListener('keydown',e=>{if(e.key==='Enter')send()});
+$('speak').onclick=()=>{if(!('speechSynthesis'in window)){alert('Text-to-speech is not supported in this browser.');return;}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(lastAnswer);u.lang=$('lang').value;const voices=speechSynthesis.getVoices();const v=voices.find(x=>x.lang.toLowerCase().startsWith(u.lang.toLowerCase())&&/female|woman|zira|samantha/i.test(x.name))||voices.find(x=>x.lang.toLowerCase().startsWith(u.lang.toLowerCase()));if(v)u.voice=v;speechSynthesis.speak(u);};
+$('mic').onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){alert('Speech input is not supported in this browser. You can type your question instead.');return;}const r=new SR();r.lang=$('lang').value;r.onresult=e=>{$('question').value=e.results[0][0].transcript;send();};r.onerror=()=>alert('Microphone access was not available. Check Chrome site permissions.');r.start();};
+</script>
+</body></html>
